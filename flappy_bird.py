@@ -4,7 +4,7 @@ import time
 from machine import Pin
 import time
 from gpio_lcd import GpioLcd
-from sprites import *
+#from sprites import *
 from hw import *
 
 print("LCD 20x4 write test. Adjust contrast if necessary")
@@ -13,7 +13,7 @@ print("LCD 20x4 write test. Adjust contrast if necessary")
 lcd = GpioLcd(rs_pin=Pin(27), enable_pin=Pin(25),
               d4_pin=Pin(33), d5_pin=Pin(32), d6_pin=Pin(21), d7_pin=Pin(22),
               num_lines=4, num_columns=20)
-lcd.custom_char(0, bird)
+#lcd.custom_char(0, bird)
 pb1 = Pin(4, Pin.IN)                 # External pull-up and debounce
 
 SCREEN=[[' ']*20]*4
